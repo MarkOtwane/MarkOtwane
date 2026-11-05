@@ -1,4 +1,4 @@
-# MARK OTWANE – A SOFTWARE DEVELOPER
+# MARK OTWANE – A SOFTWARE ENGINEER
 Mark Otwane is a software engineer and CEO of MicroTech Solutions, driving digital innovation with a vision of a connected Africa and a mission to create jobs by linking skilled youth with service opportunities.
 
 ## 🌐 Socials:
