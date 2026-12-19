@@ -1,16 +1,47 @@
 # MARK OTWANE – A FULL-STACK SOFTWARE DEVELOPER | FOUNDER & DEVELOPER OF CHUKA EATS | APPLIED COMPUTER SCIENCE
 I build web and mobile software, work across frontend and backend systems, and enjoy turning practical problems into useful products.
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/https://www.behance.net/otwanemark254) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/otwanemark) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/otwanemark/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mark-otwane-800871349/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://www.pinterest.com/MicroTechSolutionsLimited/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/MarkOtwane) 
+## Core technologies
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+**Languages:** JavaScript · TypeScript · Python · Java
 
-# Featured work
-Chuka Eats
+**Frontend:** React · Angular · Next.js
+
+**Backend:** Node.js · Express · NestJS
+
+**Databases:** PostgreSQL · MongoDB · MySQL · NeonDB
+
+**Tools:** Git · GitHub · Docker · CI/CD · Vercel · Render
+
+## Featured work
+
+### [Chuka Eats](https://chukaeats.co.ke)
+
 A food-delivery platform founded and developed by me. Visit the live
 product to explore it.
+
+### Other software projects
+
+Explore my public repositories below. For each featured repository, I
+aim to provide: - A clear problem statement and feature list. - The
+technologies actually used in that project. - Setup instructions and
+environment-variable examples (without secrets). - Screenshots or a
+short demo where useful. - A concise explanation of my personal
+contribution.
+
+## What I'm looking for
+
+I'm open to **junior full-stack developer roles, software engineering
+internships, and paid contract opportunities**, including remote
+opportunities with teams that can engage developers based in Kenya.
+
+The best way to evaluate my work is to explore the projects in my
+repositories and the live Chuka Eats application.
+
+------------------------------------------------------------------------
+
+*Please contact me through LinkedIn for professional opportunities:
+[Mark Otwane](https://www.linkedin.com/in/mark-otwane-800871349).*
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=MarkOtwane&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
