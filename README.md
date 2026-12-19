@@ -1,4 +1,4 @@
-# MARK OTWANE – A SOFTWARE ENGINEER
+# MARK OTWANE – A FULL-STACK SOFTWARE DEVELOPER | FOUNDER & DEVELOPER OF CHUKA EATS | APPLIED COMPUTER SCIENCE
 Mark Otwane is a software engineer and CEO of MicroTech Solutions, driving digital innovation with a vision of a connected Africa and a mission to create jobs by linking skilled youth with service opportunities.
 
 ## 🌐 Socials:
@@ -6,6 +6,12 @@ Mark Otwane is a software engineer and CEO of MicroTech Solutions, driving digit
 
 # 💻 Tech Stack:
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+
+# Featured work
+Chuka Eats
+A food-delivery platform founded and developed by me. Visit the live
+product to explore it.
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=MarkOtwane&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=MarkOtwane&theme=dark&hide_border=false)<br/>
