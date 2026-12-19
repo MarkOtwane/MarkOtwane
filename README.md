@@ -3,9 +3,9 @@ I build web and mobile software, work across frontend and backend systems, and e
 
 ## Core technologies
 
-**Languages:** JavaScript · TypeScript · Python · Java
+**Languages:** JavaScript · TypeScript · Python
 
-**Frontend:** React · Angular · Next.js
+**Frontend:** React · Angular
 
 **Backend:** Node.js · Express · NestJS
 
