@@ -5,11 +5,11 @@ I build web and mobile software, work across frontend and backend systems, and e
 
 **Languages:** JavaScript · TypeScript · Python
 
-**Frontend:** React · Angular
+**Frontend:** React
 
-**Backend:** Node.js · Express · NestJS
+**Backend:** Node.js · Express
 
-**Databases:** PostgreSQL · MongoDB · MySQL · NeonDB
+**Databases:** PostgreSQL · MongoDB · NeonDB
 
 **Tools:** Git · GitHub · Docker · CI/CD · Vercel · Render
 
