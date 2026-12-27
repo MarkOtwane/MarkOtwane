@@ -7,7 +7,7 @@ I build web and mobile software, work across frontend and backend systems, and e
 
 **Frontend:** React
 
-**Backend:** Node.js · Express
+**Backend:** Node.js · Express · NestJS
 
 **Databases:** PostgreSQL · MongoDB · NeonDB
 
